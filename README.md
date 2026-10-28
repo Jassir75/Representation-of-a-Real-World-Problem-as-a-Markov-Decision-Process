@@ -178,7 +178,7 @@ print("\nDiscount Factor:", discount_factor)
 
 ## Output
 
-<img width="1024" height="591" alt="image" src="https://github.com/user-attachments/assets/2af6bade-6dd4-4d61-96f9-f708473a8abe" />
+<img width="1024" height="591" alt="image" src="https://github.com/user-attachments/assets/d0689749-048d-42b1-88f2-2938217d371a" />
 
 
 ## Result
