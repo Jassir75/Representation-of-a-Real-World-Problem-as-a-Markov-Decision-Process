@@ -109,8 +109,8 @@ $$
 ---
 ## Graphical Representation
 
-print("Name: Hanshika Varthini R")
-print("Register Number: 212223240046\n")
+print("Name: Jassir Sulthan ")
+print("Register Number: 212224240060  \n")
 
 # States
 states = [
